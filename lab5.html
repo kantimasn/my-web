@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sriracha&display=swap" rel="stylesheet">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+             font-family: "Sriracha", cursive;
+        }
+    </style>
+    </head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bg-">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">หน้าแรก</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">เสื้อสาขา</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">เสื้อช็อป</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">เสื้อฟุตบอล</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">ติดต่อ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="bg-danger-subtle text-black text-center p-3 mb-3">
+        <h1>ระบบจองเสื้อสาขาระบบสารสนเทศ</h1>
+        <p>เสื้อสวย ใส่แล้วเทสดี</p>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5">
+                <div class="card">
+                    <h4 class="card-header bg-secondary-subtle ">ฟอร์มกรอกข้อมล</h4>
+                    <div class="card-body">
+                        <form action="">
+                            <div class="mb-3">
+                                <label for="" class="form-label">ชื่อ-นามสกุล</label>
+                                <input type="text" class="form-control" id="">
+                            </div>
+                            <div class="mb-3">
+                                <label for="" class="form-label">สาขา</label>
+                                <input type="text" class="form-control" id="">
+                            </div>
+                            <input type="submit" value="บันทึก" class="btn btn-success ">
+                            <input type="reset" value="ยกเลิก" class="btn btn-danger">
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-7 ">
+                <div class="card ">
+                    <h4 class="card-header bg-secondary-subtle">ตารางข้อมล</h4>
+                    <div class="card-body">
+                        <table class="table table-hover table-warning">
+                            <tr>
+                                <th>คอลัมน์ 1</th>
+                                <th>คอลัมน์ 2</th>
+                                <th>คอลัมน์ 3</th>
+                                <th>คอลัมน์ 4</th>
+                            </tr>
+                            <tr>
+                                <td>แถว 1</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                            </tr>
+                            <tr>
+                                <td>แถว 2</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                            </tr>
+                            <tr>
+                                <td>แถว 3</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                                <td>ข้อมูล</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
